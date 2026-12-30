@@ -1,0 +1,33 @@
+![abcdJus · Software developer](assets/profile.svg)
+
+[한국어](README.md) · **English**
+
+# I build scheduling tools for students and teams
+
+Which deadlines should move when a meeting slips by a day? What happens to a degree plan when a required course is only offered next fall? I build web apps that help people see the consequences of a change before committing to it.
+
+## Selected work
+
+### [UTKOS · Team calendar and tasks](https://github.com/abcdJus/utkos-showcase/blob/main/README.en.md)
+
+A team votes on a meeting time and links tasks to the confirmed date. When the meeting moves, manual deadlines and completed tasks stay intact. The calendar and task list share a rule for meetings that end at midnight, so neither adds an extra day.
+
+[Rescheduling example](https://github.com/abcdJus/utkos-showcase/blob/main/README.en.md) · [Calendar design notes](https://github.com/abcdJus/utkos-showcase/blob/main/docs/calendar.en.md) · Next.js, TypeScript, PostgreSQL
+
+### UTPlanner · Multi-term degree planning
+
+The planner keeps completed courses fixed and searches for placements that respect prerequisites, corequisites, availability and credit limits. It flags requirements that need a student's judgment.
+
+Moving a fall-only course by one term can mean waiting an entire year. Students can explore the effect on later terms while keeping completed work in place.
+
+I ran 132 passing checks across five test files covering conditional prerequisites, plan generation, search, term assignments and yearly planning. · React, TypeScript, Vitest
+
+## Other projects
+
+| Project | Engineering focus |
+| --- | --- |
+| [UTable](https://github.com/abcdJus/UTable) | Pruning conflicting lecture and tutorial combinations, then sorting schedules by gaps and days on campus. |
+| [CampusTalk](https://github.com/abcdJus/campusUT) | Rebuilding a static community site with Next.js and Express, using shared TypeScript types for posts, courses and listings. |
+| TimeTodo | Bringing tasks, routines and a focus timer together while keeping the local demo separate from the Supabase account mode. |
+
+The UTKOS showcase uses fictional data. The production source and team records remain private.
