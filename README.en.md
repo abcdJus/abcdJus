@@ -22,11 +22,18 @@ Moving a fall-only course by one term can mean waiting an entire year. Students 
 
 I ran 132 passing checks across five test files covering conditional prerequisites, plan generation, search, term assignments and yearly planning. · React, TypeScript, Vitest
 
+### [UTable · Building a weekly timetable](https://github.com/abcdJus/UTable/blob/main/README.en.md)
+
+UTable grew out of **Timetable-Generator**, a team project. It builds a separate timetable for each term and saves course lists by school. As the browser selects lectures and tutorials, it discards overlapping options early.
+
+If a Monday lecture ends at 10, a 9:30 tutorial drops out while a 10 o’clock tutorial stays. Students can compare the remaining schedules by gaps between classes or days on campus.
+
+[Worked example](https://github.com/abcdJus/UTable/blob/main/README.en.md) · [Scheduler tests](https://github.com/abcdJus/UTable/blob/main/tests/scheduler.test.cjs) · JavaScript, Flask, PostgreSQL
+
 ## Other projects
 
 | Project | Engineering focus |
 | --- | --- |
-| [UTable](https://github.com/abcdJus/UTable) | Pruning conflicting lecture and tutorial combinations, then sorting schedules by gaps and days on campus. |
 | [CampusTalk](https://github.com/abcdJus/campusUT) | Rebuilding a static community site with Next.js and Express, using shared TypeScript types for posts, courses and listings. |
 | TimeTodo | Bringing tasks, routines and a focus timer together while keeping the local demo separate from the Supabase account mode. |
 

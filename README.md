@@ -22,11 +22,18 @@
 
 검증한 범위는 선수 조건, 계획 생성과 탐색, 학기별·연간 배치입니다. 관련 테스트 5개 파일에서 132개 검사를 통과했습니다. · React, TypeScript, Vitest
 
+### [UTable · 한 학기의 시간표 만들기](https://github.com/abcdJus/UTable)
+
+팀 프로젝트 **Timetable-Generator**에서 출발해 학기별 시간표를 만들고 학교별로 저장하는 UTable로 발전시켰습니다. 브라우저에서 강의와 튜토리얼 분반을 하나씩 고르며 시간이 겹치는 조합을 일찍 제외합니다.
+
+월요일 10시에 강의가 끝난다면 9시 30분 튜토리얼은 제외하고 10시 튜토리얼은 남깁니다. 가능한 시간표가 여러 개라면 공강이 짧은 순서나 등교일이 적은 순서로 비교할 수 있습니다.
+
+[분반 선택 예시](https://github.com/abcdJus/UTable#readme) · [시간표 생성 테스트](https://github.com/abcdJus/UTable/blob/main/tests/scheduler.test.cjs) · JavaScript, Flask, PostgreSQL
+
 ## 다른 프로젝트
 
 | 프로젝트 | 구현한 내용 |
 | --- | --- |
-| [UTable](https://github.com/abcdJus/UTable) | 강의와 실습 분반을 조합하며 시간이 겹치는 후보를 제외하고, 완성된 시간표를 공강과 등교일 기준으로 정렬합니다. |
 | [CampusTalk](https://github.com/abcdJus/campusUT) | 정적 커뮤니티를 Next.js와 Express로 재구성했습니다. 게시물·과목·거래 목록의 형식을 공통 TypeScript 타입으로 관리합니다. |
 | TimeTodo | 할 일, 반복 루틴, 집중 타이머를 한 화면에서 관리합니다. 브라우저 데모와 Supabase 계정 모드를 분리했습니다. |
 
