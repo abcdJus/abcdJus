@@ -14,13 +14,13 @@
 
 [가상 팀의 일정 변경 사례](https://github.com/abcdJus/utkos-showcase#readme) · [날짜 처리 설계](https://github.com/abcdJus/utkos-showcase/blob/main/docs/calendar.md) · Next.js, TypeScript, PostgreSQL
 
-### UTPlanner · 여러 학기에 걸친 수강 계획
+### [UTPlanner · 여러 학기에 걸친 수강 계획](https://github.com/abcdJus/utplanner-showcase)
 
 학생이 이미 이수한 과목을 고정하고, 선수과목과 동시 수강 조건, 개설 학기, 학점 한도를 반영해 남은 과목의 배치를 탐색합니다. 확실히 판정할 수 없는 수강 조건은 학생이 다시 확인하도록 표시합니다.
 
 예를 들어 가을에만 열리는 과목을 한 학기 미루면 졸업 계획에는 1년 차이가 날 수도 있습니다. 이처럼 한 번의 변경이 이후 학기에 미치는 영향을 검토할 수 있게 했습니다.
 
-검증한 범위는 선수 조건, 계획 생성과 탐색, 학기별·연간 배치입니다. 관련 테스트 5개 파일에서 132개 검사를 통과했습니다. · React, TypeScript, Vitest
+[가상 과목 4개의 배치 비교](https://github.com/abcdJus/utplanner-showcase#readme) · 수강 계획 관련 테스트 132건 통과 · React, TypeScript, Vitest
 
 ### [UTable · 한 학기의 시간표 만들기](https://github.com/abcdJus/UTable)
 
@@ -35,6 +35,6 @@
 | 프로젝트 | 구현한 내용 |
 | --- | --- |
 | [CampusTalk](https://github.com/abcdJus/campusUT) | 정적 커뮤니티를 Next.js와 Express로 재구성했습니다. 게시물·과목·거래 목록의 형식을 공통 TypeScript 타입으로 관리합니다. |
-| TimeTodo | 할 일, 반복 루틴, 집중 타이머를 한 화면에서 관리합니다. 브라우저 데모와 Supabase 계정 모드를 분리했습니다. |
+| [TimeTodo](https://github.com/abcdJus/timetodo-showcase) | 월·수·금 루틴을 화요일에 쉬면 연속 기록이 유지됩니다. 데모에서 금요일을 건너뛰고 다음 날의 기록을 확인할 수 있습니다. |
 
-UTKOS는 설계 사례와 가상 데이터 데모를 공개합니다. 실제 팀 기록과 운영 코드는 비공개로 관리합니다.
+UTKOS, UTPlanner, TimeTodo는 가상 데이터로 만든 독립 데모입니다. 각 저장소의 **demo/index.html**을 내려받아 브라우저에서 바로 실행할 수 있습니다.

@@ -14,13 +14,13 @@ A team votes on a meeting time and links tasks to the confirmed date. When the m
 
 [Rescheduling example](https://github.com/abcdJus/utkos-showcase/blob/main/README.en.md) · [Calendar design notes](https://github.com/abcdJus/utkos-showcase/blob/main/docs/calendar.en.md) · Next.js, TypeScript, PostgreSQL
 
-### UTPlanner · Multi-term degree planning
+### [UTPlanner · Multi-term degree planning](https://github.com/abcdJus/utplanner-showcase/blob/main/README.en.md)
 
 The planner keeps completed courses fixed and searches for placements that respect prerequisites, corequisites, availability and credit limits. It flags requirements that need a student's judgment.
 
 Moving a fall-only course by one term can mean waiting an entire year. Students can explore the effect on later terms while keeping completed work in place.
 
-I ran 132 passing checks across five test files covering conditional prerequisites, plan generation, search, term assignments and yearly planning. · React, TypeScript, Vitest
+[Compare plans for four fictional courses](https://github.com/abcdJus/utplanner-showcase/blob/main/README.en.md) · 132 passing planner checks · React, TypeScript, Vitest
 
 ### [UTable · Building a weekly timetable](https://github.com/abcdJus/UTable/blob/main/README.en.md)
 
@@ -35,6 +35,6 @@ If a Monday lecture ends at 10, a 9:30 tutorial drops out while a 10 o’clock t
 | Project | Engineering focus |
 | --- | --- |
 | [CampusTalk](https://github.com/abcdJus/campusUT) | Rebuilding a static community site with Next.js and Express, using shared TypeScript types for posts, courses and listings. |
-| TimeTodo | Bringing tasks, routines and a focus timer together while keeping the local demo separate from the Supabase account mode. |
+| [TimeTodo](https://github.com/abcdJus/timetodo-showcase/blob/main/README.en.md) | A Monday, Wednesday and Friday routine keeps its streak on Tuesday. Try skipping Friday and see where the streak stands on Saturday. |
 
-The UTKOS showcase uses fictional data. The production source and team records remain private.
+The UTKOS, UTPlanner and TimeTodo demos use fictional data. Download **demo/index.html** from each showcase and open it in your browser.
